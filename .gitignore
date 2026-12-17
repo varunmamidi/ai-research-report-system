@@ -1,0 +1,6 @@
+.env
+venv/
+.venv/
+__pycache__/
+*.zip
+data/pdfs/agentic-ai-whitepaper.pdf

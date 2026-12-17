@@ -1,0 +1,3 @@
+https://en.wikipedia.org/wiki/Retrieval-augmented_generation
+https://en.wikipedia.org/wiki/AI_agent
+https://lilianweng.github.io/posts/2023-06-23-agent/

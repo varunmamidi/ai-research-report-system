@@ -1,0 +1,10 @@
+langchain
+langchain-core
+langchain-community
+langchain-groq
+langsmith
+pypdf
+beautifulsoup4
+requests
+python-dotenv
+pydantic

@@ -1,0 +1,1 @@
+SYNTHETIC TEST DATA. An invented team note: agentic AI pilots should keep a human approval step for actions that change data, and should log every tool call for audit.
